@@ -49,7 +49,7 @@ python tgbot.py
 ## Структура проекта
 
 ```text
-test-bot/
+test-bot-master/
 ├── handlers/           # Хендлеры для обработки сообщений и команд
 │   ├── start.py
 │   └── help.py
