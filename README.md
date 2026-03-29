@@ -1,23 +1,12 @@
-<h1 align="center">🤖 Telegram Test Bot (Учебный проект)</h1>
-<p align="center">
-  Telegram-бот, разработанный с использованием фреймворка aiogram, предназначен для обучения и практики создания ботов на Python.
-</p>
 
-<p align="center">
-  <img src="https://img.shields.io/github/languages/top/MuratOfficial/test-bot?style=flat-square" />
-  <img src="https://img.shields.io/github/license/MuratOfficial/test-bot?style=flat-square" />
-  <img src="https://img.shields.io/github/stars/MuratOfficial/test-bot?style=flat-square" />
-</p>
 
----
-
-## 🚀 О проекте
+##  О проекте
 
 **Test Bot** — это простой Telegram-бот, созданный для изучения основ работы с фреймворком aiogram. Проект демонстрирует базовую структуру бота, обработку команд и сообщений, а также организацию кода с использованием хендлеров.
 
 ---
 
-## 🧰 Стек технологий
+## Стек технологий
 
 - **Язык программирования**: Python 3.8+
 - **Фреймворк**: aiogram
@@ -26,7 +15,7 @@
 
 ---
 
-## ⚙️ Функциональность
+## Функциональность
 
 - ✅ Обработка команд `/start` и `/help`
 - ✅ Ответы на текстовые сообщения
@@ -36,7 +25,7 @@
 
 ---
 
-## 📦 Установка и запуск
+## Установка и запуск
 
 ```bash
 # 1. Клонируйте репозиторий
@@ -57,7 +46,7 @@ echo "BOT_TOKEN=your_bot_token_here" > .env
 python tgbot.py
 ```
 
-## 🗂️ Структура проекта
+## Структура проекта
 
 ```text
 test-bot/
@@ -71,22 +60,3 @@ test-bot/
 ├── .gitignore
 └── requirements.txt    # Список зависимостей
 ```
-
-## 🤝 Вклад
-
-Хочешь внести свой вклад? Добро пожаловать!
-```bash
-# Форкни репозиторий
-# Создай новую ветку
-git checkout -b feature/my-feature
-
-# Внеси изменения и сделай коммит
-git commit -m "Добавил новую фичу"
-
-# Отправь изменения
-git push origin feature/my-feature
-
-# Создай Pull Request!
-```
-
-<p align="center"><b>Создано с ❤️ в учебных целях by <a href="https://github.com/MuratOfficial">MuratOfficial</a></b></p>
